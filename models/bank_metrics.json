@@ -1,0 +1,47 @@
+{
+  "model_name": "Gradient Boosting",
+  "accuracy": 0.9005,
+  "precision": 0.9034,
+  "recall": 0.9188,
+  "f1_score": 0.911,
+  "roc_auc": 0.9688,
+  "confusion_matrix": [
+    [
+      782,
+      109
+    ],
+    [
+      90,
+      1019
+    ]
+  ],
+  "cv_scores": {
+    "XGBoost": 0.9111,
+    "Gradient Boosting": 0.9116,
+    "Random Forest": 0.9064
+  },
+  "feature_names": [
+    "credit_score",
+    "monthly_income",
+    "age",
+    "existing_emis",
+    "employment_type",
+    "loan_amount",
+    "property_owned",
+    "annual_income",
+    "dti_ratio",
+    "income_to_loan_ratio"
+  ],
+  "feature_importances": {
+    "credit_score": 0.547684,
+    "dti_ratio": 0.12077,
+    "annual_income": 0.082942,
+    "income_to_loan_ratio": 0.077311,
+    "monthly_income": 0.059345,
+    "employment_type": 0.056171,
+    "property_owned": 0.019035,
+    "existing_emis": 0.015595,
+    "age": 0.013338,
+    "loan_amount": 0.00781
+  }
+}
